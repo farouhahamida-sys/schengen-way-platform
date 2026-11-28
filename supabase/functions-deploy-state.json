@@ -1,0 +1,21 @@
+{
+  "projectId": "73213708",
+  "functions": {
+    "monitoring-bot": {
+      "hasChanged": false,
+      "hash": "dff10d2b93030727b4db20a9c8db7e4ba2074f0ef3f13add85d99fe0ae7671e0"
+    },
+    "monitoring-orchestrator": {
+      "hasChanged": false,
+      "hash": "2801904b041a7729cb8f07bdddf3f3fb717df7b65bf8fdabcc9cb8234e41d319"
+    },
+    "send-notification": {
+      "hasChanged": false,
+      "hash": "0e408f4c0d3760fbfbc55b4574e4c6c5061b8bd7823d98987674386aa44c1491"
+    },
+    "send-telegram": {
+      "hasChanged": false,
+      "hash": "d7b84b273dbdf8140813f5a280fea4517eca55b76f9dc91cb7f5978f1c54d6ea"
+    }
+  }
+}

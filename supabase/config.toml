@@ -1,0 +1,11 @@
+[functions.send-notification]
+verify_jwt = true
+
+[functions.monitoring-orchestrator]
+verify_jwt = true
+
+[functions.send-telegram]
+verify_jwt = true
+
+[functions.monitoring-bot]
+verify_jwt = false
